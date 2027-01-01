@@ -1,0 +1,4 @@
+{%- comment -%} A look into the well, and around it one segment for each chapter. site.js colours the ones that have been read. {%- endcomment -%}
+<div class="depth"><canvas data-ring="{{ include.n }}" aria-hidden="true"></canvas><svg viewBox="-100 -100 200 200" role="img" aria-label="Chapter {{ include.n }} of 18">
+{%- for g in site.data.nav %}{% for p in g.pages %}{% if p.n %}{% assign a = p.n | minus: 1 | times: 20 %}<path pathLength="100" d="M0-94A94 94 0 0 1 28.300-89.600" transform="rotate({{ a }})" class="l-{{ g.line }}{% if p.n == include.n %} now{% endif %}" data-u="{{ p.url }}"/>{% endif %}{% endfor %}{% endfor -%}
+</svg></div>

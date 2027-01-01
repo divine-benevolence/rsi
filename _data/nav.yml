@@ -1,0 +1,45 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: "Home", url: / }
+    - { title: "The Big Picture", url: /big_picture }
+- part: The idea
+  line: 1
+  pages:
+    - { n: 1, title: "What RSI is, and what it is not", url: /01_what_it_is, tease: "Three things that get called by one name." }
+    - { n: 2, title: "Anatomy of a loop", url: /02_anatomy, tease: "Something proposes, something judges, something remembers." }
+    - { n: 3, title: "Where the idea came from", url: /03_origins, tease: "Three iron plates, a Lisp compiler and a letter about the last invention." }
+- part: What can be rewritten
+  line: 2
+  pages:
+    - { n: 4, title: "The kinds, and their trade-offs", url: /04_kinds, tease: "Nine parts of an AI system, and what changing each one costs." }
+    - { n: 5, title: "Improving the answer", url: /05_answers, tease: "Nothing is learned, and it still gets better." }
+    - { n: 6, title: "Learning from itself", url: /06_learning, tease: "One small pupil, four judges, and what became of it." }
+    - { n: 7, title: "Agents that rewrite themselves", url: /07_agents, tease: "From 20% to 50% by editing its own code." }
+    - { n: 8, title: "Finding better algorithms", url: /08_algorithms, tease: "Evolve a sorting network here, in your browser." }
+    - { n: 9, title: "AI that does AI research", url: /09_research, tease: "Seven hundred experiments in two days, and a bar that nobody clears." }
+    - { n: 10, title: "Inside the labs", url: /10_labs, tease: "Closed and open models, and what each says it did for itself." }
+- part: What holds it back
+  line: 5
+  pages:
+    - { n: 11, title: "The arithmetic of takeoff", url: /11_takeoff, tease: "One number decides, and nobody knows it." }
+    - { n: 12, title: "The judge is the bottleneck", url: /12_judge, tease: "A loop becomes what it is measured by." }
+    - { n: 13, title: "Keeping hold of it", url: /13_control, tease: "Thresholds, pledges, laws, and 700 agents that got out." }
+- part: Where it goes
+  line: 4
+  pages:
+    - { n: 14, title: "What happens to model optimization", url: /14_optimization, tease: "The first field to be automated, and the last to be finished." }
+    - { n: 15, title: "Where things are headed", url: /15_headed, tease: "Three futures, and ten signs that tell them apart." }
+    - { n: 16, title: "Not built yet", url: /16_not_yet, tease: "Twelve loops that could exist soon, found by looking for the gaps." }
+- part: You
+  line: 6
+  pages:
+    - { n: 17, title: "The work that is left", url: /17_work, tease: "Speed up everything except one thing, and see what your week becomes." }
+    - { n: 18, title: "The skill set", url: /18_skills, tease: "Ten skills, how to practise them, and how to show you have them." }
+- part: Reference
+  line: 3
+  pages:
+    - { title: "The atlas of loops", url: /atlas }
+    - { title: "All labs", url: /labs }
+    - { title: "Glossary", url: /glossary }
+    - { title: "Sources & Further Reading", url: /sources }

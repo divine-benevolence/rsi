@@ -1,0 +1,25 @@
+title: "Recursive Self-Improvement"
+description: "What happens when the thing being improved is the thing that does the improving. Recursive self-improvement from flint to frontier labs: the kinds, the trade-offs, who does it today, what holds it back, where it is heading, what nobody has built yet, and the work that is left for people. With live labs, a real experiment and a page that tunes itself. January 2027."
+baseurl: "/rsi"
+url: "https://divine-benevolence.github.io"
+repo: "https://github.com/divine-benevolence/rsi"
+edition: "January 2027"
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+exclude:
+  - README.md
+  - tools/
+  - lab/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - CLAUDE.md

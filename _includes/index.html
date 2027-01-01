@@ -1,0 +1,7 @@
+<div class="idx wide">
+{%- for g in site.data.nav %}{% assign f = g.pages | first %}{% if f.n %}
+<section class="l-{{ g.line }}"><h2>{{ g.part }}</h2><ul>
+{%- for p in g.pages %}<li><a href="{{ p.url | remove_first: '/' }}.html" data-u="{{ p.url }}"><b>{{ p.n }}</b><span>{{ p.title }}</span><em>{{ p.tease }}</em></a></li>{% endfor -%}
+</ul></section>
+{%- endif %}{% endfor %}
+</div>

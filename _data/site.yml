@@ -1,0 +1,14 @@
+short: RSI
+brand: RSI
+key: rsi
+default_theme: day
+themes: [[day, Daylight], [sepia, Sepia], [night, Night], [signature, The well], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&family=Vollkorn:ital,wght@0,400..800;1,400..600&display=swap"
+prose_a: Vollkorn
+prose_b: Recursive
+ten_title: Told to a ten-year-old
+search_hint: "Search: Gödel machine, judge, AlphaEvolve, takeoff, skills…"
+glossary_url: /glossary
+prev: Back up
+next: Deeper
+colophon: "Set in Recursive, a typeface whose letters have dials, and Vollkorn. The well is drawn by code while you look at it. The model in chapter 6 was trained for this guide on four processor cores."

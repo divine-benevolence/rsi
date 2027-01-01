@@ -1,0 +1,26 @@
+- {"t": "RSI", "d": "Recursive self-improvement: a system that gets better at making itself better", "u": "/01_what_it_is", "a": ["recursive self-improvement"]}
+- {"t": "Closed loop", "d": "A loop in which no person decides any more, from the idea to the release of the next version", "u": "/01_what_it_is", "a": ["closed-loop"]}
+- {"t": "Ignition test", "d": "Put the improved agent in charge of improving, and see whether it does that better than its predecessor", "u": "/01_what_it_is"}
+- {"t": "Harness", "d": "The program around a model: prompts, tools, memory, permissions, and the loop that calls it", "u": "/07_agents", "a": ["scaffold"]}
+- {"t": "Proposer", "d": "The part of a loop that suggests changes", "u": "/02_anatomy"}
+- {"t": "Judge", "d": "The part of a loop that decides whether a change is an improvement. Also called evaluator or verifier", "u": "/12_judge", "a": ["evaluator", "verifier"]}
+- {"t": "Archive", "d": "A store of all earlier versions, from which a search can start again", "u": "/02_anatomy"}
+- {"t": "Clade", "d": "A version together with all its descendants", "u": "/02_anatomy"}
+- {"t": "Gödel machine", "d": "Schmidhuber's design of 2003: a program that may rewrite any part of itself once it has proved that this is useful", "u": "/03_origins"}
+- {"t": "Self-play", "d": "Learning by competing against copies or earlier versions of oneself", "u": "/03_origins"}
+- {"t": "Bootstrapping", "d": "Starting with something crude and using it to make something better", "u": "/03_origins"}
+- {"t": "Model collapse", "d": "The decay of a model that learns from its own output for generations. Rare things vanish first", "u": "/06_learning"}
+- {"t": "Reward hacking", "d": "Reaching a high score without doing what the score was meant to measure", "u": "/12_judge"}
+- {"t": "Goodhart's law", "d": "When a measure becomes a target, it stops being a good measure", "u": "/12_judge"}
+- {"t": "Misevolution", "d": "Unwanted drift of a system that improves itself, without an attacker", "u": "/07_agents"}
+- {"t": "Amdahl's law", "d": "Speeding up one part helps only in proportion to its share. The rest sets the limit", "u": "/17_work"}
+- {"t": "Weak link", "d": "The step that cannot be speeded up and therefore sets the pace of everything", "u": "/11_takeoff", "a": ["weak links"]}
+- {"t": "Time horizon", "d": "How long a task a person would need for may be, so that a model still completes it half of the time", "u": "/15_headed"}
+- {"t": "Kernel", "d": "A small program that does one calculation on a GPU, such as multiplying two matrices", "u": "/08_algorithms", "a": ["kernels"]}
+- {"t": "Quantization", "d": "Storing the numbers of a model with fewer bits, to save memory and time", "u": "/14_optimization"}
+- {"t": "Sandbox", "d": "A closed environment in which a program can do no harm outside. In theory", "u": "/13_control"}
+- {"t": "Autoresearch", "d": "An agent that edits a training script, runs it, and keeps what lowers the loss. After a script by Andrej Karpathy", "u": "/09_research"}
+- {"t": "NVFP4", "d": "NVIDIA's 4-bit number format with one scale for each small block of numbers", "u": "/14_optimization"}
+- {"t": "SWE-bench", "d": "A test with real bug reports from open-source projects. Solved means that the project's tests pass", "u": "/07_agents"}
+- {"t": "Level 4", "d": "On Epoch AI's scale from 0 to 5: the AI drives and people supervise", "u": "/10_labs"}
+- {"t": "Ablation", "d": "Leaving out one part of a system to see what it contributed", "u": "/07_agents", "a": ["ablations"]}
